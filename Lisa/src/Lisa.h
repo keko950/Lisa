@@ -14,4 +14,8 @@
 
 #include "Lisa/EntryPoint.h"
 
+void tuput() {
+    return 0;
+}
+
 // -------------------
